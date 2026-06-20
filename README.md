@@ -6,9 +6,10 @@
 
 An AI-powered EDA copilot for profiling datasets, diagnosing quality issues, generating ML guidance, and exporting analysis reports.
 
-`[screenshot goes here]`
+<img width="1912" height="867" alt="image" src="https://github.com/user-attachments/assets/042c88cd-7be7-4816-9f98-544694fbbeb6" />
 
-Live demo: `https://your-demo-link.example.com`
+
+App Link: https://your-demo-link.example.com](https://datasense-ai-fntdecbt3kf6ua9sdzywv8.streamlit.app/
 
 ## Features
 
